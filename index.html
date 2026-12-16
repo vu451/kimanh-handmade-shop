@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FBEFB8">
+<title>Kim Anh Handmade | Túi xách móc thủ công</title>
+<meta property="og:title" content="Kim Anh Handmade | Túi xách móc thủ công">
+<meta property="og:description" content="Túi xách móc thủ công – Mang nét riêng trong từng thiết kế.">
+<meta name="description" content="Kim Anh Handmade: túi xách móc thủ công – Mang nét riêng trong từng thiết kế.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:image" content="images/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Kim Anh Handmade","description":"Túi xách móc thủ công – Mang nét riêng trong từng thiết kế.","telephone":"0376093468","image":"images/hero.jpg","sameAs":["https://www.facebook.com/share/1A669TPxfT/","https://www.tiktok.com/@kim_anh0285","https://zalo.me/0376093468"]}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%91%9C%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<script src="js/boot.js"></script>
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#top"><img class="lg" src="images/logo.svg" alt="" data-fb="hide"><span>Kim Anh</span></a>
+<nav class="main" aria-label="Menu chính"><a href="#cua-hang">Cửa hàng</a><a href="#che-tac">Chế tác</a><a href="#thanh-toan" data-feat="payment">Đặt cọc</a><a href="#tra-cuu" data-feat="track">Tra cứu đơn</a><a href="#hoi-dap">Hỏi đáp</a><a href="#lien-he">Liên hệ</a></nav>
+<div class="acts"><button class="cartbtn alt" id="openOrders" type="button" aria-label="Mở đơn đã đặt">Đơn đã đặt<b class="cb hidden" data-oc>0</b></button><button class="cartbtn" id="openCart" type="button" aria-label="Mở giỏ hàng">Giỏ hàng<b class="cb hidden" data-cc>0</b></button></div>
+<a class="zl" id="zl" href="https://zalo.me/0376093468" target="_blank" rel="noopener noreferrer">Zalo</a>
+<button class="hb" id="menuBtn" type="button" aria-label="Mở menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div>
+<h1>KIM ANH HANDMADE</h1>
+<p><b>Túi xách móc thủ công – Mang nét riêng trong từng thiết kế.</b><br>Mỗi chiếc túi của Kim Anh được móc thủ công từ sợi, từng hàng một. Chọn kiểu bạn thích và nhắn Zalo để chốt đơn.</p>
+<div class="btns"><a class="btn red" href="#cua-hang">Xem túi</a><a class="btn" href="#che-tac">Cách chúng mình làm</a></div>
+</div>
+<img class="bagart" src="images/hero.jpg" alt="Hai chiếc túi móc của Kim Anh" data-c="#274B94">
+</div></div>
+
+<section class="trust" aria-label="Cam kết của Kim Anh"><div class="wrap"><ul><li>Móc tay từng mũi, từng hàng</li><li>Làm theo đơn, báo thời gian trước khi chốt</li><li>Nhận làm mẫu theo yêu cầu</li><li>Chốt đơn nhanh qua Zalo</li></ul></div></section>
+
+<section id="cua-hang" class="paper"><div class="wrap">
+<h2 class="rv">Cửa hàng</h2>
+<p class="rv">Mỗi chiếc làm thủ công nên số lượng có hạn.</p>
+<div class="tools"><input id="qsI" type="search" placeholder="Tìm theo tên, mã, nhóm, màu…" aria-label="Tìm sản phẩm"><select id="srtI" aria-label="Sắp xếp"><option value="">Sắp xếp</option><option value="a">Giá thấp đến cao</option><option value="d">Giá cao đến thấp</option></select></div>
+<div class="filters" id="filters" role="group" aria-label="Lọc theo loại"></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section class="how" id="dat-hang"><div class="wrap"><h2 class="rv">Đặt túi trong 3 bước</h2><ol>
+<li class="rv"><b>Chọn mẫu</b>Xem túi bạn thích, chọn lựa chọn phù hợp rồi thêm vào giỏ.</li>
+<li class="rv" style="--d:90ms"><b>Gửi thông tin nhận hàng</b>Điền họ tên, số điện thoại, địa chỉ. Bạn nhận mã đơn KA-… để theo dõi.</li>
+<li class="rv" style="--d:180ms"><b>Đặt cọc hoặc nhắn Zalo</b>Đặt cọc để Kim Anh bắt đầu làm, hoặc nhắn Zalo để thống nhất cách thanh toán.</li></ol></div></section>
+
+<section id="che-tac"><div class="wrap">
+<h2 class="rv">Chế tác thủ công</h2>
+<div class="craft">
+<div class="rv"><h3>Chất liệu</h3><p>Sợi được chọn theo từng mẫu túi. Thông tin loại sợi cụ thể sẽ ghi trên trang từng sản phẩm.</p></div>
+<div class="rv" style="--d:90ms"><h3>Kỹ thuật</h3><p>Móc bằng tay, từng mũi và từng hàng, nên mỗi chiếc có thể khác nhau đôi chút.</p></div>
+<div class="rv" style="--d:180ms"><h3>Thời gian</h3><p>Túi được làm theo đơn, thời gian hoàn thành báo trước khi bạn chốt.</p></div>
+</div>
+<ol class="steps"><li class="rv">Chọn sợi</li><li class="rv" style="--d:60ms">Lên form</li><li class="rv" style="--d:120ms">Móc thân túi</li><li class="rv" style="--d:180ms">Làm quai và đáy</li><li class="rv" style="--d:240ms">Hoàn thiện</li><li class="rv" style="--d:300ms">Kiểm tra</li><li class="rv" style="--d:360ms">Đóng gói</li></ol>
+</div></section>
+
+<section id="thanh-toan" data-feat="payment"><div class="wrap"><h2 class="rv">Đặt cọc &amp; thanh toán</h2>
+<div class="tabs" role="tablist"><button class="chip" id="tbPay" role="tab" aria-pressed="true" type="button">Đặt cọc / Thanh toán</button><button class="chip" id="tbCus" role="tab" aria-pressed="false" type="button" data-feat="custom">Đặt làm theo yêu cầu</button></div>
+<div id="vPay"><form id="pf" class="formcard"><label for="pc">Mã đơn (KA-… hoặc KC-…)</label><input id="pc" autocomplete="off" autocapitalize="characters"><label for="pp">Số điện thoại đặt hàng</label><input id="pp" inputmode="tel" autocomplete="tel"><br><button class="btn red" type="submit">Xem thông tin thanh toán</button></form><div id="pr" class="formcard hidden" role="status" aria-live="polite"></div></div>
+<div id="vCus" class="hidden"><form id="cf" class="formcard"><p class="note">Gửi yêu cầu, Kim Anh sẽ báo giá và thời gian làm. Chỉ đặt cọc được sau khi cửa hàng xác nhận giá. Yêu cầu được lưu ở mục “Đơn đã đặt” để bạn theo dõi báo giá.</p>
+<label for="cn">Họ tên</label><input id="cn" autocomplete="name"><label for="cp">Số điện thoại</label><input id="cp" inputmode="tel" autocomplete="tel">
+<label for="cm">Mẫu muốn làm</label><input id="cm" placeholder="Ví dụ: Túi hoa nổi"><label for="cl">Màu</label><input id="cl"><label for="cs">Kích thước</label><input id="cs" placeholder="Nếu có"><label for="cq2">Kiểu quai</label><input id="cq2"><label for="cu">Số lượng</label><input id="cu" type="number" min="1" max="20" value="1"><label for="cv">Nội dung yêu cầu</label><textarea id="cv" rows="3"></textarea><br><button class="btn red" type="submit">Gửi yêu cầu</button></form><div id="cr" class="formcard note hidden" role="status" aria-live="polite"></div></div>
+</div></section>
+
+<section id="tra-cuu" class="paper" data-feat="track"><div class="wrap"><h2 class="rv">Tra cứu đơn hàng</h2>
+<form id="tf" class="formcard"><label for="tc">Mã đơn hoặc mã yêu cầu</label><input id="tc" placeholder="KA-XXXXXXXX hoặc KC-XXXXXXXX" autocomplete="off" autocapitalize="characters"><label for="tp">Số điện thoại đặt hàng</label><input id="tp" inputmode="tel" autocomplete="tel"><br><button class="btn red" type="submit">Tra cứu</button></form>
+<div id="tr" class="formcard note hidden" role="status" aria-live="polite"></div></div></section>
+</main>
+
+<section class="faq" id="hoi-dap"><div class="wrap"><h2 class="rv">Câu hỏi thường gặp</h2>
+<details><summary>Đặt cọc như thế nào?</summary><p>Với đơn cần cọc, web hiển thị số tiền và mã chuyển khoản trong mục “Đơn đã đặt”. Đơn không yêu cầu cọc có thể chọn thanh toán khi nhận (COD).</p></details>
+<details><summary>Tôi muốn mẫu riêng thì làm sao?</summary><p>Gửi yêu cầu ở mục “Đặt làm theo yêu cầu”. Kim Anh báo giá và thời gian làm; bạn chỉ đặt cọc được sau khi cửa hàng xác nhận giá.</p></details>
+<details><summary>Bao lâu thì nhận được túi?</summary><p>Túi làm theo đơn nên thời gian hoàn thành được báo trước khi bạn chốt. Phí ship trao đổi qua Zalo.</p></details>
+<details><summary>Mỗi chiếc có giống hệt ảnh không?</summary><p>Túi móc bằng tay từng mũi nên mỗi chiếc có thể khác nhau đôi chút.</p></details>
+<details><summary>Có đổi trả không?</summary><p>Cửa hàng không nhận đổi trả, vì vậy bạn vui lòng xem kỹ mẫu trước khi đặt.</p></details></div></section>
+
+<footer id="lien-he"><div class="wrap">
+<div><h3>Kim Anh Handmade</h3><p>Túi xách móc thủ công.<br>Chính sách: không đổi trả, vui lòng xem kỹ mẫu trước khi đặt.</p></div>
+<div><h3>Liên hệ</h3><p>Hotline/Zalo: <a href="tel:0376093468">0376093468</a><br>
+<a href="https://www.facebook.com/share/1A669TPxfT/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook</a> ·
+<a href="https://www.tiktok.com/@kim_anh0285" target="_blank" rel="noopener noreferrer">TikTok</a> ·
+<a href="https://zalo.me/0376093468" target="_blank" rel="noopener noreferrer">Zalo</a></p></div>
+</div></footer>
+
+<nav id="mbar" aria-label="Thanh điều hướng nhanh">
+<a href="#cua-hang"><i aria-hidden="true">🛍️</i>Cửa hàng</a>
+<a href="#thanh-toan" data-feat="payment"><i aria-hidden="true">💳</i>Đặt cọc</a>
+<button type="button" id="mbCart"><i aria-hidden="true">🧺</i>Giỏ<b class="cb hidden" data-cc>0</b></button>
+<button type="button" id="mbOrders"><i aria-hidden="true">📦</i>Đơn<b class="cb hidden" data-oc>0</b></button>
+<button type="button" id="mbMenu"><i aria-hidden="true">☰</i>Menu</button>
+</nav>
+
+<div class="scrim" id="scrim"></div>
+
+<aside class="panel side" id="menu" aria-label="Menu" aria-hidden="true">
+<button class="x" type="button" data-close aria-label="Đóng">×</button>
+<h2>Menu</h2>
+<nav class="mlist" aria-label="Menu trên điện thoại">
+<a href="#cua-hang" data-close>🛍️ Cửa hàng</a><a href="#che-tac" data-close>🧶 Chế tác</a><a href="#thanh-toan" data-close data-feat="payment">💳 Đặt cọc &amp; thanh toán</a><a href="#tra-cuu" data-close data-feat="track">🔎 Tra cứu đơn</a><a href="#lien-he" data-close>📞 Liên hệ</a>
+</nav>
+<div class="mact"><button class="btn red" type="button" data-open="cart">Giỏ hàng <b class="cb hidden" data-cc>0</b></button><button class="btn" type="button" data-open="orders">Đơn đã đặt <b class="cb hidden" data-oc>0</b></button><a class="btn" id="zaloMenu" href="https://zalo.me/0376093468" target="_blank" rel="noopener noreferrer">Nhắn Zalo</a></div>
+</aside>
+
+<aside class="panel" id="cart" aria-label="Giỏ hàng và đơn hàng" aria-hidden="true">
+<div class="phead"><button class="x" type="button" data-close aria-label="Đóng">×</button><h2>Giỏ hàng &amp; đơn hàng</h2>
+<div class="ptabs" role="tablist"><button type="button" role="tab" id="tabCart" data-tab="cart" aria-selected="true">Giỏ hàng</button><button type="button" role="tab" id="tabOrders" data-tab="orders" aria-selected="false">Đơn đã đặt</button></div></div>
+<div class="pbody"><div id="paneCart" role="tabpanel" aria-labelledby="tabCart"></div><div id="paneOrders" role="tabpanel" aria-labelledby="tabOrders" class="hidden"></div></div>
+</aside>
+<aside class="panel" id="detail" aria-label="Chi tiết sản phẩm" aria-hidden="true">
+<button class="x" type="button" data-close aria-label="Đóng">×</button>
+<div id="detailBody"></div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+<noscript><div class="note" style="margin:16px">Trang cần bật JavaScript để xem sản phẩm và đặt hàng. Bạn có thể nhắn Zalo 0376093468.</div></noscript>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<pattern id="st" width="14" height="12" patternUnits="userSpaceOnUse"><path d="M1 1 L7 11 L13 1" fill="none" stroke="var(--c,#274B94)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></pattern>
+<g id="bag"><path d="M130 150 C130 40 270 40 270 150" fill="none" stroke="var(--d,#5B3A24)" stroke-width="14" stroke-linecap="round"/>
+<path d="M70 150 H330 L355 380 Q356 400 336 400 H64 Q44 400 45 380 Z" fill="url(#st)" stroke="var(--d,#5B3A24)" stroke-width="6" stroke-linejoin="round"/></g>
+</defs></svg>
+
+<script src="config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

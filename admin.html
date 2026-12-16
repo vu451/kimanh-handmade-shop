@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://script.google.com https://script.googleusercontent.com; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Kim Anh – Quản trị</title>
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<div id="login" class="wrap" style="max-width:420px;margin-top:12vh">
+<div class="card"><h1>Quản trị Kim Anh</h1>
+<form id="lf"><label for="k">Mã quản trị</label><input id="k" type="password" autocomplete="current-password">
+<p id="le" class="muted" style="color:var(--red);min-height:1.2em"></p>
+<button class="red" type="submit">Đăng nhập</button></form></div></div>
+
+<div id="app" class="hide">
+<header><div class="wrap"><h1>Kim Anh – Quản trị</h1>
+<nav id="nav" aria-label="Mục"></nav>
+<button id="out" class="sm">Đăng xuất</button></div></header>
+<main class="wrap" id="main"></main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="config.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
