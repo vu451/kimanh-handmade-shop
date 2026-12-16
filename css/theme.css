@@ -1,0 +1,132 @@
+/* =====================================================================
+   KIM ANH HANDMADE – THEME v5 "Mũi móc"
+   Ý tưởng: mũi móc chữ V là họa tiết xuyên suốt (viền header, gạch chân
+   tiêu đề, khung ảnh hero, chân trang). Nạp SAU main.css; chỉ đổi phần
+   nhìn (màu, bóng, viền, hình khối) để không phá bố cục responsive gốc.
+   ===================================================================== */
+:root{
+  --butter:#FBEFB8; --cream:#FFFBE8; --yarn:#274B94; --yarn-d:#1B3470; --cocoa:#5B3A24; --cocoa-d:#3E2616;
+  --poppy:#C42B1F; --poppy-d:#9E1F15; --honey:#E8A33C; --leaf:#2F7D4F;
+  --stitch:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='8'%3E%3Cpath d='M1.5 1.5 7 6.5l5.5-5' fill='none' stroke='%23274B94' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  --stitch-r:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='8'%3E%3Cpath d='M1.5 1.5 7 6.5l5.5-5' fill='none' stroke='%23C42B1F' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  --sh:0 1px 2px rgba(62,38,22,.06),0 8px 24px rgba(62,38,22,.09);
+  --sh2:0 2px 4px rgba(62,38,22,.08),0 24px 56px rgba(62,38,22,.22);
+  --ring:0 0 0 4px rgba(39,75,148,.18);
+}
+::selection{background:var(--yarn);color:#fff}
+body{background:
+  radial-gradient(1000px 560px at 95% -8%,#FFF7C9,transparent 62%),
+  radial-gradient(800px 560px at -10% 38%,#FFE8A0,transparent 62%),
+  var(--butter)}
+h1,h2,h3{color:var(--cocoa-d)}
+h2{letter-spacing:-.02em}
+/* gạch chân tiêu đề = một hàng mũi móc */
+section h2::after{width:84px;height:10px;border-radius:0;margin-top:12px;
+  background:var(--stitch-r) 0 0/14px 8px repeat-x}
+.paper{background:linear-gradient(180deg,var(--cream),#FFF6D0);border-block:0;position:relative}
+.paper::before,.paper::after{content:"";position:absolute;left:0;right:0;height:8px;background:var(--stitch) 0 0/14px 8px repeat-x;opacity:.35}
+.paper::before{top:0}.paper::after{bottom:0}
+
+/* ---------- Header ---------- */
+header{background:rgba(251,239,184,.82);border-bottom:0}
+header::after{content:"";display:block;height:8px;background:var(--stitch) 0 0/14px 8px repeat-x;opacity:.45}
+.logo{color:var(--cocoa-d);letter-spacing:-.01em}
+.lg{border:2px solid var(--yarn);box-shadow:0 0 0 3px var(--butter),0 0 0 5px rgba(39,75,148,.35)}
+nav.main a{color:var(--cocoa-d);font-weight:500}
+nav.main a::after{background:var(--stitch-r) 0 0/14px 8px repeat-x;height:8px;bottom:-6px;transform-origin:left}
+.cartbtn{background:linear-gradient(180deg,var(--cocoa),var(--cocoa-d));border-color:var(--cocoa-d);box-shadow:0 6px 16px rgba(62,38,22,.28),inset 0 1px 0 rgba(255,255,255,.18)}
+.cartbtn.alt{background:var(--cream);color:var(--cocoa-d);border-color:var(--cocoa)}
+.cb{background:var(--poppy);color:#fff;box-shadow:0 0 0 2px var(--butter)}
+.zl{background:var(--yarn);color:#fff;box-shadow:0 6px 16px rgba(39,75,148,.35)}
+
+/* ---------- Hero: ảnh trong khung vòm có viền mũi móc ---------- */
+.hero{background:
+  radial-gradient(420px 420px at 82% 40%,rgba(232,163,60,.28),transparent 70%),
+  radial-gradient(520px 320px at 8% 100%,rgba(39,75,148,.10),transparent 70%)}
+.hero h1{font-size:clamp(40px,7.2vw,84px);line-height:.98;letter-spacing:-.035em;color:var(--cocoa-d);
+  text-shadow:0 2px 0 rgba(255,255,255,.55)}
+.hero p{color:#3b2a1d}
+.hero p b{color:var(--yarn-d);font-family:var(--head);font-weight:600;font-size:1.1em;line-height:1.35;display:inline-block;margin-bottom:6px}
+.bagart{border-radius:999px 999px 28px 28px;border:6px solid var(--cream);box-shadow:var(--sh2);
+  outline:3px dashed var(--yarn);outline-offset:12px;object-fit:cover;background:var(--paper)}
+
+/* ---------- Nút ---------- */
+.btn{border-radius:999px;border:2px solid var(--cocoa);background:var(--cream);color:var(--cocoa-d);font-weight:600;
+  box-shadow:0 3px 0 var(--cocoa),0 10px 20px rgba(62,38,22,.12);transition:transform .2s var(--e),box-shadow .2s var(--e),background .2s}
+.btn:active{transform:translateY(3px);box-shadow:0 0 0 var(--cocoa)}
+.btn.red{background:linear-gradient(180deg,#DB3A2C,var(--poppy-d));border-color:var(--poppy-d);color:#fff;
+  box-shadow:0 3px 0 #6f130c,0 12px 24px rgba(196,43,31,.32),inset 0 1px 0 rgba(255,255,255,.28)}
+.btn.red:active{box-shadow:0 0 0 #6f130c}
+.mini{border-radius:999px}
+
+/* ---------- Tìm kiếm & lọc ---------- */
+.tools input,.tools select,input,textarea,select{background:#fffdf2;border:2px solid #E7D27A;border-radius:14px;color:var(--ink);transition:border-color .2s,box-shadow .2s}
+input:focus,textarea:focus,select:focus{border-color:var(--yarn);box-shadow:var(--ring);outline:none}
+.chip{background:var(--cream);border:2px solid #E7D27A;color:var(--cocoa-d);border-radius:999px;font-weight:500}
+.chip[aria-pressed=true]{background:var(--yarn);border-color:var(--yarn-d);color:#fff;box-shadow:0 6px 14px rgba(39,75,148,.3)}
+
+/* ---------- Thẻ sản phẩm ---------- */
+.card{background:var(--cream);border:1px solid #EBD98A;border-radius:24px;overflow:hidden;box-shadow:var(--sh);position:relative}
+.card .pic{background:linear-gradient(160deg,#FFF3BF,#F6DE86);position:relative}
+.card .pic::after{content:"";position:absolute;inset:auto 0 0 0;height:36%;background:linear-gradient(180deg,transparent,rgba(62,38,22,.18));pointer-events:none}
+.card .ph{object-fit:cover}
+.card .in{background:var(--cream);border-top:8px solid transparent;border-image:none;background-image:var(--stitch);background-repeat:repeat-x;background-size:14px 8px;background-position:0 0;padding-top:20px}
+.card h3{font-size:1.08rem;color:var(--cocoa-d);letter-spacing:-.01em}
+.price{color:var(--poppy);font-family:var(--head);font-weight:700}
+.tag{background:#FFEFB0;color:var(--cocoa-d);border:1px solid #E7D27A;border-radius:999px}
+.stk.low{color:#9a5a00}.stk.out{color:var(--poppy-d)}
+
+/* ---------- Chế tác ---------- */
+.craft div{border:1px solid #EBD98A;border-left:0;border-top:8px solid transparent;background:var(--cream) var(--stitch) 0 0/14px 8px repeat-x;border-radius:22px}
+.craft h3{color:var(--yarn-d)}
+.steps li{background:var(--cream);border:1px solid #EBD98A;border-radius:999px;text-align:center;font-weight:500}
+.steps li::before{color:var(--poppy);font-family:var(--head);font-weight:700}
+
+/* ---------- Khối mới: niềm tin / đặt hàng / FAQ ---------- */
+.trust{padding:0;margin-top:-28px;position:relative;z-index:2}
+.trust ul{list-style:none;margin:0;padding:18px 22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 24px;
+  background:var(--cream);border:2px solid var(--cocoa);border-radius:24px;box-shadow:0 5px 0 var(--cocoa),var(--sh)}
+.trust li{display:flex;gap:10px;align-items:flex-start;font-weight:500;color:var(--cocoa-d);line-height:1.4}
+.trust li::before{content:"";flex:none;width:18px;height:10px;margin-top:7px;background:var(--stitch-r) 0 0/18px 10px no-repeat}
+.how{padding:72px 0}
+.how ol{list-style:none;counter-reset:h;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.how li{counter-increment:h;background:var(--cream);border:1px solid #EBD98A;border-radius:22px;padding:22px;box-shadow:var(--sh);position:relative}
+.how li::before{content:counter(h);display:grid;place-items:center;width:44px;height:44px;margin-bottom:12px;border-radius:50%;
+  background:var(--yarn);color:#fff;font:700 20px var(--head);box-shadow:0 0 0 4px var(--butter),0 0 0 6px rgba(39,75,148,.35)}
+.how b{display:block;font:700 1.15rem var(--head);color:var(--cocoa-d);margin-bottom:4px}
+.faq{padding:72px 0}
+.faq details{background:var(--cream);border:1px solid #EBD98A;border-radius:18px;margin-top:12px;box-shadow:var(--sh);overflow:hidden}
+.faq summary{cursor:pointer;list-style:none;padding:16px 20px;font-weight:600;color:var(--cocoa-d);display:flex;justify-content:space-between;gap:12px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--yarn);color:#fff;font-weight:700;transition:transform .25s var(--e)}
+.faq details[open] summary::after{transform:rotate(45deg);background:var(--poppy)}
+.faq details p{margin:0;padding:0 20px 18px;color:#3b2a1d;max-width:68ch}
+
+/* ---------- Form, bảng, panel ---------- */
+.formcard,.blk,.ord{background:var(--cream);border:1px solid #EBD98A;border-radius:22px;box-shadow:var(--sh)}
+.blk>h3 .n{background:var(--yarn);color:#fff}
+.panel{background:linear-gradient(180deg,#FFFDF0,var(--butter));box-shadow:var(--sh2)}
+.scrim.on{backdrop-filter:blur(3px)}
+.toast{background:var(--cocoa-d);border-radius:16px;box-shadow:var(--sh2)}
+.okbox{border-radius:20px}
+
+/* ---------- Chân trang ---------- */
+footer{background:linear-gradient(180deg,var(--cocoa),var(--cocoa-d));color:#F6E7BF;position:relative;padding-top:34px}
+footer::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:var(--stitch-r) 0 0/14px 8px repeat-x;filter:brightness(1.6)}
+footer h3{color:#FFE9A8}
+footer a{color:#fff;text-decoration-color:var(--honey);text-underline-offset:3px}
+
+/* ---------- Thanh dưới trên điện thoại ---------- */
+#mbar{background:rgba(255,251,232,.92);backdrop-filter:blur(14px);border-top:2px solid var(--cocoa);box-shadow:0 -10px 30px rgba(62,38,22,.14)}
+#mbar a,#mbar button{color:var(--cocoa-d)}
+
+/* ---------- Thanh cuộn + tôn trọng giảm chuyển động ---------- */
+html{scrollbar-color:var(--yarn) var(--butter)}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+}
+@media(max-width:760px){
+  .bagart{outline-offset:8px}
+  .trust{margin-top:-18px}
+  .trust ul{padding:16px}
+}
